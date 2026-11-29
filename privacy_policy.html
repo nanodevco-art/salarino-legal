@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy for Salarino: Budget &amp; Expenses</title>
+  <meta name="description" content="Privacy Policy for Salarino: Budget &amp; Expenses">
+  <link rel="stylesheet" href="assets/legal.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="topbar">
+    
+    
+    <nav class="switch" aria-label="Language">
+        <a href="privacy_policy.html" lang="en" hreflang="en" aria-current="page">English</a>
+        <a href="privacy_policy_ar.html" lang="ar" hreflang="ar">العربية</a>
+        
+        
+    </nav>
+  </header>
+  <main id="content" class="doc">
+    <h1>Privacy Policy for Salarino: Budget &amp; Expenses</h1>
+    <p class="meta"><strong>Last updated:</strong> 2026-11-28 · <strong>Version:</strong> 1.0</p>
+      <p class="meta"><strong>Publisher:</strong> Nanodevcorporate</p>
+      <p class="meta"><strong>Privacy contact:</strong> nanodevco@gmail.com</p>
+      <p class="meta"><strong>Postal address:</strong> Riyadh, Kingdom of Saudi Arabia</p>
+      <p class="meta"><strong>App identifier:</strong> com.masaref.masaref</p>
+    <nav class="toc" aria-label="Contents">
+      <p class="toc-title">Contents</p>
+      <ol>
+          <li><a href="#s1">1. About this policy</a></li>
+          <li><a href="#s2">2. Data stored on your device</a></li>
+          <li><a href="#s3">3. Permissions and device features</a></li>
+          <li><a href="#s4">4. Internet connections</a></li>
+          <li><a href="#s5">5. Advertising and consent</a></li>
+          <li><a href="#s6">6. Voice entry, receipt scanning and bank messages</a></li>
+          <li><a href="#s7">7. Accounts, sign-in, sharing and household features</a></li>
+          <li><a href="#s8">8. Purchases</a></li>
+          <li><a href="#s9">9. Backups, exports and sharing that you start</a></li>
+          <li><a href="#s10">10. Retention and deletion</a></li>
+          <li><a href="#s11">11. Security</a></li>
+          <li><a href="#s12">12. Children</a></li>
+          <li><a href="#s13">13. Your rights and choices</a></li>
+          <li><a href="#s14">14. International transfers</a></li>
+          <li><a href="#s15">15. Changes to this policy</a></li>
+          <li><a href="#s16">16. Contact</a></li>
+      </ol>
+    </nav>
+      <div class="callout" role="note"><p><strong>Summary.</strong> Salarino keeps your financial records on your device. The developer does not operate servers that receive your ledger, and you do not need an account to use the app. The app connects to the internet only to show advertisements and to look up reference exchange rates. Your transactions, amounts, account names, categories, notes, budgets and receipt images are never sent to us.</p></div>
+      <h2 id="s1">1. About this policy</h2>
+      <p>Salarino ("we", "us") is a personal budgeting and expense tracking app for Android. This policy explains what the app stores, what leaves your device, and the choices you have. It covers only the Salarino app.</p>
+      <p>This policy is written in English and translated into other languages for convenience. If a translation conflicts with the English version, the English version controls.</p>
+      <h2 id="s2">2. Data stored on your device</h2>
+      <p>The following information is stored only on your device, in the app's private storage:</p>
+      <ul>
+      <li>The records you enter: transactions, amounts, dates, notes, accounts, currencies, categories, monthly budgets, recurring entries and Split Bill entries.</li>
+      <li>For a transaction in a currency that differs from the account currency, the exchange rate and its date. The rate is saved with the transaction so that old records keep the rate that was used.</li>
+      <li>App settings, such as language, theme and the first day of the week.</li>
+      </ul>
+      <p>The records are kept in a local SQLite database, accessed through the Drift library. The developer does not receive a copy. The app does not add its own encryption layer to this database; it relies on the operating system's app sandbox and on the device's storage encryption, which is enabled by default on most current phones.</p>
+      <h2 id="s3">3. Permissions and device features</h2>
+      <p>The app itself requests two permissions. Libraries it includes, such as the ads SDK, add their own, including the advertising ID permission:</p>
+      <ul>
+      <li><strong>Internet (<code>INTERNET</code>)</strong>: used for advertisements and exchange-rate lookups (see Sections 4 and 5).</li>
+      <li><strong>Microphone (<code>RECORD_AUDIO</code>)</strong>: used only when you use voice entry and tap the microphone to speak an entry (see Section 6).</li>
+      </ul>
+      <p>Other features work as follows:</p>
+      <ul>
+      <li><strong>Receipt photos:</strong> you choose a photo from your gallery or take one with your camera app. The app's manifest does not declare a camera permission.</li>
+      <li><strong>Bank messages:</strong> you paste the text of a bank message into the app yourself. The app does not read or receive your text messages and does not request SMS permissions.</li>
+      <li><strong>Import and backup files:</strong> you choose the CSV or Excel (.xlsx) file to import transactions from, and the backup file to restore. Files are read on your device.</li>
+      <li>The app's manifest does not request access to your location or contacts.</li>
+      </ul>
+      <h2 id="s4">4. Internet connections</h2>
+      <p>The app connects to the internet only in these cases:</p>
+      <ul>
+      <li><strong>Advertising</strong> through Google's Mobile Ads SDK (see Section 5).</li>
+      <li><strong>Exchange-rate lookups</strong> to the Frankfurter API at <code>api.frankfurter.dev</code>. The app requests a reference rate when you enter a transaction, or review a voice entry, in a currency that differs from the account currency. The request contains only the two currency codes involved (for example USD and SAR), plus the standard connection details that any internet request includes, such as your IP address. The service can see these details. The rate and its date are then saved on your device with the transaction.</li>
+      </ul>
+      <p>The app does not send your transactions, amounts, account names, categories, notes, budgets or receipt images to the developer or to any server operated by the developer. Speech recognition is described in Section 6.</p>
+      <h2 id="s5">5. Advertising and consent</h2>
+      <ul>
+      <li>The free version shows banner advertisements from Google AdMob, through the Google Mobile Ads SDK. Banners appear only on the <strong>Home</strong>, <strong>History</strong>, <strong>Insights</strong> and <strong>More</strong> screens. They do not appear on the screens where you enter money, voice entries, bank messages, Split Bill or transfers.</li>
+      <li>Google may collect and process data to deliver and measure ads, such as an advertising identifier, your IP address (from which an approximate location can be derived), device and app information, and ad interaction data. Google's handling of this data is described in the <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer">Google Advertising policies</a>.</li>
+      <li><strong>Consent:</strong> in regions where consent is required by law, such as the European Economic Area, the United Kingdom and Switzerland, the app uses Google's User Messaging Platform (UMP). If the consent status is unknown, or consent has not been given, the app does not request advertisements. Where Google reports that consent is not required, the app may request advertisements without showing a form. In every case the app requests advertisements only when Google's consent tool says it can.</li>
+      <li><strong>Changing your choices:</strong> open <strong>More → Settings → Privacy &amp; ad options</strong>. This opens Google's privacy options form. You can also manage ad personalization and reset your advertising identifier in your phone's Google or Ads settings.</li>
+      <li>We do not use your ledger data to choose advertisements or to build advertising profiles, and we do not sell personal information.</li>
+      </ul>
+      <h2 id="s6">6. Voice entry, receipt scanning and bank messages</h2>
+      <ul>
+      <li><strong>Voice entry:</strong> when you tap the microphone, your phone's speech recognition service turns your speech into text. On Android this is usually the service supplied by Google. Depending on your device, language and settings, recognition may run on the device or be processed by the provider's servers under that provider's privacy policy. Salarino does not save audio recordings and does not send audio to the developer.</li>
+      <li><strong>Receipt scanning:</strong> text is recognized on your device with on-device text recognition (Google ML Kit) and with a receipt recognition model bundled in the app. Receipt images and recognized text are not sent to the developer.</li>
+      <li><strong>Bank messages:</strong> the bank message import works only on text that you paste into the app.</li>
+      </ul>
+      <h2 id="s7">7. Accounts, sign-in, sharing and household features</h2>
+      <ul>
+      <li>This version does not offer account sign-in, cloud synchronization or account sharing. The app does not create an account for you.</li>
+      <li>Household collaboration is in development and is not connected to any server in this version.</li>
+      <li>If such features are added later, they will be optional, you will be asked to opt in, and this policy will be updated before they are offered.</li>
+      </ul>
+      <h2 id="s8">8. Purchases</h2>
+      <p>No purchases are offered in this version. The app does not sell subscriptions, does not process payments and does not collect payment or billing details. If paid features are added in a future version, payments would be handled by Google Play, and this policy and the Terms of Service would be updated before those features are offered.</p>
+      <h2 id="s9">9. Backups, exports and sharing that you start</h2>
+      <p>Nothing leaves your device unless you choose to share it. The app offers these actions:</p>
+      <ul>
+      <li><strong>Data backup:</strong> creates a JSON file that contains your records and settings, saved to a location you choose. You can restore a backup from the same section. <strong>Backup files are not encrypted.</strong> Keep them in a safe place and do not share them with people you do not trust. The app shows this warning before a backup is created.</li>
+      <li><strong>Export financial data:</strong> creates a CSV file of your transactions. The file is passed to your phone's share sheet, and you choose where it goes. PDF and Excel exports are not available in this version.</li>
+      <li><strong>Send feedback:</strong> creates a text report that contains the app version, operating system and version, language, theme mode, a timestamp, and the description you write. The report contains no transaction amounts and no bank message text. The report is shared only when you tap send, through your phone's share sheet.</li>
+      <li>Temporary export files created by the app are removed when the app starts.</li>
+      </ul>
+      <p>Once a file leaves the app, for example by being saved to your files, sent by email or uploaded elsewhere, we cannot control or delete it.</p>
+      <h2 id="s10">10. Retention and deletion</h2>
+      <ul>
+      <li>Your records stay on your device until you delete them, clear all data, or uninstall the app.</li>
+      <li><strong>Delete individual records</strong> inside the app.</li>
+      <li><strong>Clear all data:</strong> go to <strong>More → Settings → Data backup → Clear all data</strong> and confirm. This replaces the local ledger with an empty one, with a default Cash account and the default categories.</li>
+      <li><strong>Uninstall:</strong> removing the app deletes its private app storage on the device.</li>
+      <li>Backup and CSV files are separate files that you control. Delete them directly from the place where you saved them.</li>
+      <li>The developer keeps no copy of your records, so deleted records cannot be recovered by us.</li>
+      <li>Advertising data held by Google is retained under Google's own policies.</li>
+      <li>If you email us, we keep your message and our replies only as long as needed to answer and resolve your request.</li>
+      </ul>
+      <h2 id="s11">11. Security</h2>
+      <p>These measures are implemented in the app:</p>
+      <ul>
+      <li>Your records are stored in the app's private storage and protected by the operating system's app sandbox.</li>
+      <li>Automatic Android backup is disabled for the app, and the backup rules exclude the local database and preferences from cloud backup and from device-to-device transfer.</li>
+      <li>Connections to external services use HTTPS. Cleartext (unencrypted) network traffic is disabled in the Android app configuration.</li>
+      <li>Advertisements are requested only when consent allows it, as described in Section 5.</li>
+      <li>Data leaves the app only through actions you start, such as a backup, an export or a feedback report.</li>
+      </ul>
+      <p>No system is completely secure. You are responsible for protecting your phone with a screen lock and for protecting any backup or export files you create.</p>
+      <h2 id="s12">12. Children</h2>
+      <p>Salarino is a personal finance tool for adults. It is not directed at children, and users must be 18 or older under the Terms of Service. The app does not require an account. We do not knowingly collect personal information from children. If you believe a child has provided personal information to us, contact us at the address in Section 16. Advertisements shown in the app are delivered by Google under Google's policies.</p>
+      <h2 id="s13">13. Your rights and choices</h2>
+      <p>Depending on where you live, laws such as the EU and UK General Data Protection Regulation (GDPR and UK GDPR), the California Consumer Privacy Act as amended by the CPRA, the Saudi Personal Data Protection Law (PDPL) and Egypt's Personal Data Protection Law No. 151 of 2020 may give you rights over personal data. These rights generally include access, correction, deletion, portability, restriction or objection to processing, and withdrawal of consent, as well as the right to complain to a supervisory authority.</p>
+      <p>Because the developer does not hold your records on servers, the app itself provides the main tools:</p>
+      <ul>
+      <li><strong>Access and portability:</strong> view your records in the app, export them as CSV, or create a JSON backup.</li>
+      <li><strong>Correction:</strong> edit records in the app.</li>
+      <li><strong>Deletion:</strong> delete records, clear all data, or uninstall the app (Section 10).</li>
+      <li><strong>Advertising consent:</strong> change your choices at <strong>More → Settings → Privacy &amp; ad options</strong> (Section 5).</li>
+      </ul>
+      <p>We do not sell personal information. For data that Google processes in advertising, Google's policies apply, and you can use the choices described in Section 5.</p>
+      <p>To make another request, contact us at the address in Section 16. Because we do not hold your records, we may only be able to confirm that and direct you to the tools above.</p>
+      <p><strong>Legal bases.</strong> Advertising runs only with your consent. Exchange-rate lookups and voice entry run because you ask for those features. Support emails are used to answer you. We answer privacy requests within the periods required by applicable law.</p>
+      <h2 id="s14">14. International transfers</h2>
+      <p>The app does not send your records to the developer, so the developer does not transfer them internationally. When you use advertising, exchange-rate lookups or speech recognition, the providers described in Sections 4 to 6 may process the limited data described there outside your country. They do so under their own privacy policies and safeguards.</p>
+      <h2 id="s15">15. Changes to this policy</h2>
+      <p>We may update this policy. When we do, we will change the "Last updated" date at the top. For material changes, we will also describe them in the app's release notes. If a future version changes how data is handled, the change will be described before the feature is enabled.</p>
+      <h2 id="s16">16. Contact</h2>
+      <p>For questions about this policy, or to make a request under Section 13, contact:</p>
+      <ul>
+      <li><strong>Email:</strong> nanodevco@gmail.com</li>
+      <li><strong>Publisher:</strong> Nanodevcorporate</li>
+      <li><strong>Postal address:</strong> Riyadh, Kingdom of Saudi Arabia</li>
+      </ul>
+  </main>
+  <footer class="foot">
+    <p></p>
+  </footer>
+</body>
+</html>
