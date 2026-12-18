@@ -21,7 +21,7 @@
   </header>
   <main id="content" class="doc">
     <h1>Privacy Policy for Salarino: Budget &amp; Expenses</h1>
-    <p class="meta"><strong>Last updated:</strong> 2026-11-28 · <strong>Version:</strong> 1.0</p>
+    <p class="meta"><strong>Last updated:</strong> 2026-12-13 · <strong>Version:</strong> 1.1</p>
       <p class="meta"><strong>Publisher:</strong> Nanodevcorporate</p>
       <p class="meta"><strong>Privacy contact:</strong> nanodevco@gmail.com</p>
       <p class="meta"><strong>Postal address:</strong> Riyadh, Kingdom of Saudi Arabia</p>
@@ -47,7 +47,7 @@
           <li><a href="#s16">16. Contact</a></li>
       </ol>
     </nav>
-      <div class="callout" role="note"><p><strong>Summary.</strong> Salarino keeps your financial records on your device. The developer does not operate servers that receive your ledger, and you do not need an account to use the app. The app connects to the internet only to show advertisements and to look up reference exchange rates. Your transactions, amounts, account names, categories, notes, budgets and receipt images are never sent to us.</p></div>
+      <div class="callout" role="note"><p><strong>Summary.</strong> Salarino keeps your financial records on your device. The developer does not operate servers that receive your ledger, and you do not need an account to use the app. The app connects to the internet for advertisements, reference exchange rates, and (only when the selected age band is 18 or older) Google Firebase Analytics and Crashlytics. Your financial records are not included in Firebase events.</p></div>
       <h2 id="s1">1. About this policy</h2>
       <p>Salarino ("we", "us") is a personal budgeting and expense tracking app for Android. This policy explains what the app stores, what leaves your device, and the choices you have. It covers only the Salarino app.</p>
       <p>This policy is written in English and translated into other languages for convenience. If a translation conflicts with the English version, the English version controls.</p>
@@ -73,10 +73,11 @@
       <li>The app's manifest does not request access to your location or contacts.</li>
       </ul>
       <h2 id="s4">4. Internet connections</h2>
-      <p>The app connects to the internet only in these cases:</p>
+      <p>The app connects to the internet in these cases:</p>
       <ul>
       <li><strong>Advertising</strong> through Google's Mobile Ads SDK (see Section 5).</li>
       <li><strong>Exchange-rate lookups</strong> to the Frankfurter API at <code>api.frankfurter.dev</code>. The app requests a reference rate when you enter a transaction, or review a voice entry, in a currency that differs from the account currency. The request contains only the two currency codes involved (for example USD and SAR), plus the standard connection details that any internet request includes, such as your IP address. The service can see these details. The rate and its date are then saved on your device with the transaction.</li>
+      <li><strong>Firebase Analytics and Crashlytics (Google):</strong> enabled only after an 18-or-older age band is selected. Analytics records app opens, screens, fixed feature names, app language, and technical app/device details and identifiers to help us understand feature use. Crashlytics sends crash traces and technical context such as app version, operating system, device model, available memory/storage and an installation identifier to diagnose and fix errors. Google may derive an approximate region from the IP address used by its services. Crashlytics retains crash traces and associated identifiers for 90 days before deletion begins. See <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Firebase privacy information</a> and the <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
       </ul>
       <p>The app does not send your transactions, amounts, account names, categories, notes, budgets or receipt images to the developer or to any server operated by the developer. Speech recognition is described in Section 6.</p>
       <h2 id="s5">5. Advertising and consent</h2>
@@ -102,7 +103,7 @@
       <h2 id="s8">8. Purchases</h2>
       <p>No purchases are offered in this version. The app does not sell subscriptions, does not process payments and does not collect payment or billing details. If paid features are added in a future version, payments would be handled by Google Play, and this policy and the Terms of Service would be updated before those features are offered.</p>
       <h2 id="s9">9. Backups, exports and sharing that you start</h2>
-      <p>Nothing leaves your device unless you choose to share it. The app offers these actions:</p>
+      <p>Financial records and files leave your device only through actions you choose, such as backup, export or sharing. Limited usage and crash diagnostics are sent to Google when the selected age band is 18 or older, as described in Section 4. The app offers these file actions:</p>
       <ul>
       <li><strong>Data backup:</strong> creates a JSON file that contains your records and settings, saved to a location you choose. You can restore a backup from the same section. <strong>Backup files are not encrypted.</strong> Keep them in a safe place and do not share them with people you do not trust. The app shows this warning before a backup is created.</li>
       <li><strong>Export financial data:</strong> creates a CSV file of your transactions. The file is passed to your phone's share sheet, and you choose where it goes. PDF and Excel exports are not available in this version.</li>
@@ -128,11 +129,11 @@
       <li>Automatic Android backup is disabled for the app, and the backup rules exclude the local database and preferences from cloud backup and from device-to-device transfer.</li>
       <li>Connections to external services use HTTPS. Cleartext (unencrypted) network traffic is disabled in the Android app configuration.</li>
       <li>Advertisements are requested only when consent allows it, as described in Section 5.</li>
-      <li>Data leaves the app only through actions you start, such as a backup, an export or a feedback report.</li>
+      <li>Firebase usage and crash diagnostics are collected only for the 18-or-older age band. Financial records are not included in Firebase events.</li>
       </ul>
       <p>No system is completely secure. You are responsible for protecting your phone with a screen lock and for protecting any backup or export files you create.</p>
       <h2 id="s12">12. Children</h2>
-      <p>Salarino is a personal finance tool for adults. It is not directed at children, and users must be 18 or older under the Terms of Service. The app does not require an account. We do not knowingly collect personal information from children. If you believe a child has provided personal information to us, contact us at the address in Section 16. Advertisements shown in the app are delivered by Google under Google's policies.</p>
+      <p>Salarino may be used by people of different ages. On first use, the app asks the user to choose an age band (under 13, 13–17, or 18 or older); it stores that choice on the device and does not ask for a date of birth. Advertising, Firebase Analytics and Crashlytics are disabled unless the selected age band is 18 or older. No ad request or Firebase telemetry collection is enabled when age is unknown or the selected age is under 18. The app does not require an account and keeps finance records on the device. Some optional features connect to providers described in this policy when the user chooses to use them. A parent or guardian should review use by a child and contact us with privacy questions or requests at the address in Section 16. This policy describes the app's current behavior; it is not a substitute for any consent required by applicable law.</p>
       <h2 id="s13">13. Your rights and choices</h2>
       <p>Depending on where you live, laws such as the EU and UK General Data Protection Regulation (GDPR and UK GDPR), the California Consumer Privacy Act as amended by the CPRA, the Saudi Personal Data Protection Law (PDPL) and Egypt's Personal Data Protection Law No. 151 of 2020 may give you rights over personal data. These rights generally include access, correction, deletion, portability, restriction or objection to processing, and withdrawal of consent, as well as the right to complain to a supervisory authority.</p>
       <p>Because the developer does not hold your records on servers, the app itself provides the main tools:</p>
